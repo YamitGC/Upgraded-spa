@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@test.com",
+      "password": "1234",
+      "role": "admin",
+      "name": "Yamit Admin"
+    },
+    {
+      "id": "2",
+      "email": "ana@test.com",
+      "password": "abcd",
+      "role": "user",
+      "name": "Ana Gómez"
+    },
+    {
+      "id": "3",
+      "email": "luis@test.com",
+      "password": "abcd",
+      "role": "user",
+      "name": "Luis Pérez"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "1",
+      "name": "Sala Azul",
+      "type": "Sala de reuniones",
+      "capacity": 10,
+      "location": "Piso 2",
+      "status": "Disponible"
+    },
+    {
+      "id": "2",
+      "name": "Oficina 101",
+      "type": "Oficina privada",
+      "capacity": 4,
+      "location": "Piso 1",
+      "status": "Disponible"
+    },
+    {
+      "id": "3",
+      "name": "Coworking Norte",
+      "type": "Espacio de coworking",
+      "capacity": 20,
+      "location": "Piso 3",
+      "status": "Disponible"
+    },
+    {
+      "id": "4",
+      "name": "Auditorio Central",
+      "type": "Auditorio",
+      "capacity": 100,
+      "location": "Piso 1",
+      "status": "No disponible"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "101",
+      "userId": "2",
+      "userName": "Ana Gómez",
+      "spaceId": "1",
+      "spaceName": "Sala Azul",
+      "date": "2026-06-10",
+      "startTime": "09:00",
+      "endTime": "11:00",
+      "reason": "Reunión de equipo de diseño",
+      "status": "Aprobada"
+    },
+    {
+      "id": "102",
+      "userId": "3",
+      "userName": "Luis Pérez",
+      "spaceId": "2",
+      "spaceName": "Oficina 101",
+      "date": "2026-06-10",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "reason": "Entrevista técnica",
+      "status": "Pendiente"
+    },
+    {
+      "id": "103",
+      "userId": "2",
+      "userName": "Ana Gómez",
+      "spaceId": "3",
+      "spaceName": "Coworking Norte",
+      "date": "2026-06-11",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "reason": "Sprint planning",
+      "status": "Pendiente"
+    }
+  ]
+}
